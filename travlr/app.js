@@ -9,6 +9,9 @@ var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 var travelRouter = require('./app_server/routes/index');
 
+// Initialize MongoDB connection
+require('./app_server/models/db');
+
 var app = express();
 
 // view engine setup
