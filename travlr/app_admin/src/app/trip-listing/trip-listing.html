@@ -1,0 +1,15 @@
+<div class="container-fluid mt-4">
+  <div class="row g-4">
+
+    <div *ngFor="let trip of trips"
+         class="col-md-4">
+
+    <app-trip-card
+        [trip]="trip"
+        (tripDeleted)="onTripDeleted($event)">
+    </app-trip-card>
+
+    </div>
+
+  </div>
+</div>
