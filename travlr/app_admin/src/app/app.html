@@ -1,14 +1,15 @@
-<nav class="navbar navbar-dark bg-dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" routerLink="/">
-      Travlr Getaways Admin
-    </a>
+<app-navbar></app-navbar>
 
-    <button class="btn btn-success"
+<div class="container mt-3">
+
+  <div *ngIf="isLoggedIn()" class="mb-3">
+    <button
+      class="btn btn-success"
       routerLink="/add-trip">
       Add Trip
     </button>
   </div>
-</nav>
 
-<router-outlet></router-outlet>
+  <router-outlet></router-outlet>
+
+</div>

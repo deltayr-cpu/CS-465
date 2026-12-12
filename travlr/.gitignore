@@ -59,3 +59,9 @@ typings/
 
 # next.js build output
 .next
+
+.env
+/app_admin/ng
+/app_admin/test-results.txt
+/.env
+!/.env.example

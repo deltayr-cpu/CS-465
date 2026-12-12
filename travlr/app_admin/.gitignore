@@ -41,3 +41,15 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary Angular files
+app_admin/ng
+app_admin/test-results.txt
+
+# Dependencies
+node_modules/

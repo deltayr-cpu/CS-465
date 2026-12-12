@@ -1,0 +1,12 @@
+.card {
+    max-width: 500px;
+    margin: auto;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+.btn {
+    padding: 10px;
+}

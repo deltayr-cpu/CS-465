@@ -1,0 +1,32 @@
+<nav class="navbar navbar-expand navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" routerLink="/">
+      Travlr Admin
+    </a>
+
+    <div class="navbar-nav ms-auto">
+
+      <a
+        *ngIf="!isLoggedIn()"
+        class="nav-link"
+        routerLink="/login">
+        Login
+      </a>
+
+      <span
+        *ngIf="isLoggedIn()"
+        class="navbar-text me-3">
+        Welcome, {{ getUsername() }}
+      </span>
+
+      <button
+        *ngIf="isLoggedIn()"
+        class="btn btn-outline-light"
+        (click)="logout()">
+        Logout
+      </button>
+
+    </div>
+  </div>
+</nav>

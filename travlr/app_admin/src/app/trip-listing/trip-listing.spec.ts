@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
 import { TripListing } from './trip-listing';
 
 describe('TripListing', () => {
@@ -8,7 +10,12 @@ describe('TripListing', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TripListing]
+      imports: [TripListing],
+      providers: [
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        provideRouter([])
+]
     })
     .compileComponents();
 
